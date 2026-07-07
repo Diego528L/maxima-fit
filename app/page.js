@@ -111,7 +111,7 @@ Com uma estrutura planejada para o seu conforto, oferecemos vestiários completo
           {destaques.map((item) => (
             <article
               key={item.title}
-              className="rounded-[1.75rem] border border-white/10 bg-white/5 p-5 backdrop-blur transition hover:-translate-y-1 hover:border-[#ff6a00]/40 hover:bg-white/10 sm:p-7"
+              className="rounded-[1.75rem] border border-white/10 bg-white/5 p-5 backdrop-blur transition hover:border-[#ff6a00]/40 hover:bg-white/10 sm:p-7"
             >
               <div className="mb-5 h-12 w-12 rounded-2xl bg-[#ff6a00]" />
               <h2 className="text-xl font-bold text-white">{item.title}</h2>
@@ -135,15 +135,15 @@ Com uma estrutura planejada para o seu conforto, oferecemos vestiários completo
           {modalidades.map((item) => (
             <article
               key={item.title}
-              className="group overflow-hidden rounded-4xl border border-white/10 bg-white/5 backdrop-blur transition hover:-translate-y-1 hover:border-[#ff6a00]/50"
+              className="group overflow-hidden rounded-4xl border border-white/10 bg-white/5 backdrop-blur transition hover:border-[#ff6a00]/50"
             >
-              <div className="relative h-48 sm:h-56">
+              <div className="relative h-48 bg-black/30 sm:h-56">
                 <Image
                   src={item.image}
                   alt={item.title}
                   fill
                   sizes="(max-width: 1280px) 50vw, 25vw"
-                  className="object-cover transition duration-500 group-hover:scale-105"
+                  className="object-contain"
                 />
                 <div className="absolute inset-0 bg-linear-to-t from-black/85 via-black/30 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-5">
