@@ -49,14 +49,14 @@ export default function Home() {
         <div className="absolute left-0 top-24 -z-10 h-72 w-72 rounded-full bg-[#ff6a00]/20 blur-3xl" />
         <div className="absolute right-0 bottom-12 -z-10 h-80 w-80 rounded-full bg-white/10 blur-3xl" />
 
-        <div className="relative mb-8 overflow-hidden rounded-4xl border border-white/10 sm:mb-10">
+        <div className="relative mb-8 mx-auto max-w-4xl overflow-hidden rounded-4xl border border-white/10 sm:mb-10">
           <Image
-            src="/maxima0.jpg"
+            src="/maxima11.jpg"
             alt="Ambiente da academia Maxima Fit"
             width={1600}
             height={900}
             priority
-            className="h-40 w-full object-cover sm:h-52 lg:h-68"
+            className="h-auto w-full object-contain"
           />
           <div className="absolute inset-0 bg-linear-to-t from-black/75 via-black/25 to-transparent" />
         </div>
@@ -102,7 +102,6 @@ Com uma estrutura planejada para o seu conforto, oferecemos vestiários completo
               </div>
             </div>
           </div>
-
         </div>
       </section>
 
@@ -199,11 +198,9 @@ Com uma estrutura planejada para o seu conforto, oferecemos vestiários completo
 
       <section className="mx-auto w-full max-w-7xl px-4 pb-10 sm:px-8 sm:pb-14 lg:px-12">
         <div className="rounded-4xl border border-[#ff6a00]/40 bg-black/40 p-6 text-center backdrop-blur sm:p-8">
-          
           <p className="mx-auto mt-3 max-w-2xl text-white/75">
             Fale com a equipe da Maxima Fit e tire suas duvidas direto no WhatsApp.
           </p>
-          
         </div>
       </section>
     </main>
